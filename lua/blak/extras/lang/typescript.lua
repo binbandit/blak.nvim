@@ -1,12 +1,13 @@
 return {
   id = "lang.typescript",
   label = "TypeScript",
-  description = "ts_ls, prettier, ESLint LSP, TS/JS Treesitter",
+  description = "TypeScript 7 native LSP, prettier, ESLint LSP, TS/JS Treesitter",
+  supersedes = { "lang.typescript-legacy" },
   treesitter = { "javascript", "typescript", "tsx", "jsdoc", "json" },
   mason = { "prettier", "prettierd" },
   lsp = {
     servers = {
-      ts_ls = {},
+      tsc = {},
       eslint = {},
     },
   },
